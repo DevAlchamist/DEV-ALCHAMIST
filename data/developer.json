@@ -1,0 +1,545 @@
+{
+  "developer": {
+    "name": "Shubhanshu Nayak",
+    "firstName": "SHUBHANSHU",
+    "lastName": "NAYAK",
+    "handle": "DevAlchamist",
+    "headline": "Freelance Full-Stack Developer",
+    "subheadline": "Web Applications, High-Performance Frontends & Custom Systems",
+    "location": "New Delhi, India",
+    "coordinates": "28.6139° N, 77.2090° E",
+    "email": "nayakshubhanshu060705@gmail.com",
+    "status": "Available for client projects",
+    "summary": "Front-end programmer living in New Delhi focusing on modern web development, full-stack applications, and interactive user experiences.",
+    "bio": "Hello 👋 I'm a Full Stack engineer from New Delhi, India. I'm passionate about building new products, clean architectures, and learning new technology.",
+    "shortBio": "Front-end cutter 🧑🏻‍💻, back-end amateur 🤷🏻‍♂️, operations digging holes person 🤦🏻‍♂️.",
+    "heroPortrait": "/assets/images/photo.png",
+    "aboutPortrait": "/assets/images/about.jpg",
+    "coverImage": "/assets/images/cover.png",
+    "social": {
+      "instagram": "https://www.instagram.com/irl_introvert/",
+      "linkedin": "https://www.linkedin.com/in/shubhanshu-nayak-9332562a4/",
+      "github": "https://github.com/DevAlchamist"
+    },
+    "skills": [
+      "Web Applications",
+      "Front-end Development",
+      "Back-end Systems",
+      "Next.js / React",
+      "TypeScript",
+      "Node.js",
+      "Tailwind CSS",
+      "REST & Serverless APIs",
+      "Database Architecture"
+    ]
+  },
+  "services": [
+    {
+      "id": "web-development",
+      "slug": "web-development",
+      "title": "Website design & development",
+      "description": "Business websites, product catalogues and responsive platforms, with custom design, content management and technical SEO.",
+      "deliverables": [
+        "Tailored typography, colors and brand layout",
+        "Responsive across mobile, tablet and desktop",
+        "Search engine & Core Web Vitals optimization",
+        "Clean component architecture and simple CMS handoff"
+      ]
+    },
+    {
+      "id": "web-app-development",
+      "slug": "web-app-development",
+      "title": "Web application development",
+      "description": "Customer portals, admin panels, booking tools and SaaS applications, with interfaces, databases, accounts and APIs developed together.",
+      "deliverables": [
+        "Secure user authentication and role-based permissions",
+        "Robust database modeling and caching",
+        "Real-time data feeds and automated background workflows",
+        "Third-party payment gateways and webhooks"
+      ]
+    },
+    {
+      "id": "custom-software",
+      "slug": "custom-business-software",
+      "title": "Custom business software development",
+      "description": "Inventory, CRM, quotations, procurement and reporting tools that connect business records and reduce repeated data entry.",
+      "deliverables": [
+        "Custom administrative panels and workflow dashboards",
+        "Workflow, quotation, and pipeline automation",
+        "Multi-role user management with auditing logs",
+        "Seamless data exporting, reporting and analytics"
+      ]
+    },
+    {
+      "id": "desktop-app",
+      "slug": "desktop-app-development",
+      "title": "Desktop application development",
+      "description": "Cross-platform desktop applications with web-based interfaces, database connections and tools for business records, files and daily operations.",
+      "deliverables": [
+        "Cross-platform Windows and macOS builds",
+        "Local SQLite / offline-first state synchronization",
+        "Native file system and peripheral hardware access",
+        "Automated background update channels"
+      ]
+    },
+    {
+      "id": "mobile-app",
+      "slug": "mobile-app-development",
+      "title": "Mobile app development",
+      "description": "Custom mobile apps for iOS and Android, from customer ordering and booking to tools staff can use away from their desks.",
+      "deliverables": [
+        "Native touch ergonomics and fluid 60fps animations",
+        "Push notifications and device hardware APIs",
+        "Offline caching and optimistic state syncing",
+        "App Store and Google Play deployment readiness"
+      ]
+    },
+    {
+      "id": "ecommerce-ordering",
+      "slug": "ecommerce-ordering",
+      "title": "E-commerce & ordering systems",
+      "description": "Product and menu browsing, checkout, pickup or delivery flows, and administration tools for handling the orders that follow.",
+      "deliverables": [
+        "Fast faceted product search and category filtering",
+        "Atomic inventory locking and cart reservations",
+        "Payment gateway and webhook reconciliation",
+        "Order management and fulfillment dashboard"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "apna-healer",
+      "name": "Apna Healer",
+      "title": "Apna Healer - Integrated Mental Wellness Ecosystem",
+      "category": "Healthcare & Wellness",
+      "tagline": "Therapist matchmaking, appointment booking, and automated payments",
+      "description": "Starting from scratch, built an integrated digital platform connecting clients, therapists, bookings, emotional support matchmaking, events, and automated operations.",
+      "image": "/assets/images/projects/apna-healer.png",
+      "url": "https://apna-healer.onrender.com/",
+      "status": "Client Project",
+      "year": "2026",
+      "color": "#0f766e",
+      "ink": "#f5f3ee",
+      "tags": ["Full-Stack", "Healthcare", "Node.js", "Matchmaking", "Payments"],
+      "challenge": "Managing clients, therapist availability, appointment bookings, and commission calculations across fragmented processes created bottlenecks and scheduling collisions.",
+      "solution": "Developed an end-to-end digital ecosystem with automated slot allocation, therapist matchmaking, integrated event management, and commission calculations.",
+      "features": [
+        { "title": "Automated Slot Allocation", "desc": "Eliminated double bookings and manual coordination with real-time schedule locking." },
+        { "title": "Therapist Matchmaking", "desc": "Context-aware algorithm pairing users with qualified mental health professionals based on personalized needs." },
+        { "title": "Commission Calculation", "desc": "Automated financial reconciliation simplifying therapist compensation and tracking." },
+        { "title": "Event Platform Integration", "desc": "Integrated group sessions, workshops, and wellness webinars with one-click enrollment." }
+      ]
+    },
+    {
+      "slug": "astrovedaverse",
+      "name": "AstroVedaVerse",
+      "title": "AstroVedaVerse - AI-Powered Conversational Astrology",
+      "category": "AI & Conversational",
+      "tagline": "AI-powered conversational horoscope and personalized astrology insights",
+      "description": "Brings artificial intelligence into the astrology experience, creating an interactive, conversational way for people to explore horoscopes and seek personalized insights.",
+      "image": "/assets/images/projects/astrovedaverse.png",
+      "url": "https://astrovedaverse.vercel.app/",
+      "status": "Client Project",
+      "year": "2026",
+      "color": "#ded1bb",
+      "ink": "#0a0a0a",
+      "tags": ["Next.js", "AI Assistant", "Conversational AI", "TypeScript"],
+      "challenge": "Traditional horoscope platforms offer static readings without interactive feedback or contextual queries tailored to specific user situations.",
+      "solution": "Built a real-time conversational interface streaming astrological interpretations tailored to user questions and planetary coordinates.",
+      "features": [
+        { "title": "Conversational AI Assistant", "desc": "Natural language understanding for astrology questions and guidance." },
+        { "title": "Personalized Insights", "desc": "Context-aware horoscope generation factoring in user birth coordinates and signs." },
+        { "title": "Real-Time Streaming", "desc": "Instant, low-latency progressive text response streaming on edge runtimes." },
+        { "title": "Responsive Vercel Deployment", "desc": "Optimized Core Web Vitals delivering fast mobile navigation." }
+      ]
+    },
+    {
+      "slug": "bivvo",
+      "name": "Bivvo",
+      "title": "Bivvo - Event & Volunteer Coordination Platform",
+      "category": "Management & Events",
+      "tagline": "Unifying event organizers, volunteers, and attendees on one platform",
+      "description": "Built an event and volunteer coordination platform that simplifies onboarding, profile management, event creation, and coordination through a unified digital ecosystem.",
+      "image": "/assets/images/projects/bivvo.png",
+      "url": "https://github.com/DevAlchamist",
+      "status": "Client Project",
+      "year": "2026",
+      "color": "#c2410c",
+      "ink": "#f5f3ee",
+      "tags": ["Role-Based Access", "Events", "Full-Stack", "Web App"],
+      "challenge": "Managing three distinct user roles (organizers, volunteers, attendees) across disconnected tools led to missed shifts and registration errors.",
+      "solution": "Designed a unified multi-tenant platform with dedicated role-specific dashboards, volunteer shift assignment tools, and live attendee tracking.",
+      "features": [
+        { "title": "3 Dedicated Role Portals", "desc": "Tailored interfaces for organizers, volunteers, and attendees with isolated permissions." },
+        { "title": "Volunteer Shift Management", "desc": "Flexible shift sign-up, attendance verification, and notification alerts." },
+        { "title": "Event Creation Wizard", "desc": "Simple multi-step event setup with ticketing and venue specifications." },
+        { "title": "Unified Coordination", "desc": "Real-time attendee rosters and broadcast communication tools." }
+      ]
+    },
+    {
+      "slug": "navotix",
+      "name": "Navotix",
+      "title": "Navotix - AI-Powered Conversational Astrology Engine",
+      "category": "AI & Mobile Web",
+      "tagline": "Conversational horoscope experience with real-time interpretation",
+      "description": "Full-fledged conversational astrology platform inspired by AstroTalk, transforming user astrological queries into tailored, interactive readings.",
+      "image": "/assets/images/projects/navotix.png",
+      "url": "https://github.com/DevAlchamist",
+      "status": "Client Project",
+      "year": "2026",
+      "color": "#6b21a8",
+      "ink": "#f5f3ee",
+      "tags": ["AI Engine", "Interactive Chat", "Astrology", "Next.js"],
+      "challenge": "Structuring complex horoscope matrices into accessible conversational dialogs that feel natural and engaging.",
+      "solution": "Integrated prompt engineering pipelines and structured user profiles to generate consistent and personalized astrology advice.",
+      "features": [
+        { "title": "Interactive Chat Engine", "desc": "Engaging conversational UI designed for deep user retention." },
+        { "title": "Horoscope Calculation Logic", "desc": "Translating astrological formulas into digestible personalized advice." },
+        { "title": "Session History", "desc": "Archived conversation threads allowing users to revisit past guidance." },
+        { "title": "Mobile-First UX", "desc": "Optimized touch ergonomics for fluid smartphone consultations." }
+      ]
+    },
+    {
+      "slug": "gadgets-arena",
+      "name": "Gadgets Arena",
+      "title": "Gadgets Arena - Electronics Storefront & Inventory Suite",
+      "category": "E-Commerce",
+      "tagline": "Modern electronics storefront with synchronized inventory and fast checkout",
+      "description": "Electronics retail platform featuring dynamic catalogue filters, shopping basket workflows, order management, and real-time stock reconciliation.",
+      "image": "/assets/images/projects/gadgetsarena.png",
+      "url": "https://github.com/DevAlchamist",
+      "status": "Client Project",
+      "year": "2026",
+      "color": "#b91c1c",
+      "ink": "#f5f3ee",
+      "tags": ["E-Commerce", "Inventory Sync", "React", "Payment Flow"],
+      "challenge": "Preventing stock over-selling during flash discounts and keeping multi-category tech product filters instant on mobile browsers.",
+      "solution": "Built atomic inventory reservations at checkout step with instant client-side faceted filtering for tech specs.",
+      "features": [
+        { "title": "Faceted Spec Search", "desc": "Filter devices by RAM, storage, chipset, screen refresh rate, and price." },
+        { "title": "Atomic Cart Reservations", "desc": "Locks stock during checkout to prevent duplicate sales." },
+        { "title": "Admin Inventory Manager", "desc": "Quick bulk price and stock updates from a unified dashboard." },
+        { "title": "Order Notification Pipeline", "desc": "Automated email and SMS updates for shipping and dispatch." }
+      ]
+    },
+    {
+      "slug": "xploroo",
+      "name": "Xploroo",
+      "title": "Xploroo - Study Consultations & Property Rental Portal",
+      "category": "Marketplace & Travel",
+      "tagline": "Study consultation bookings and property rentals under one roof",
+      "description": "Dual-purpose digital platform combining study-abroad consultation services with a property rental marketplace, complete with dedicated portals for landlords and vendors.",
+      "image": "/assets/images/projects/consultation-site.png",
+      "url": "https://github.com/DevAlchamist",
+      "status": "Client Project",
+      "year": "2025",
+      "color": "#0284c7",
+      "ink": "#f5f3ee",
+      "tags": ["Full-Stack", "Marketplace", "Landlord Portal", "Bookings"],
+      "challenge": "Balancing two distinct business offerings (educational consultation and student accommodation rentals) without confusing user navigation.",
+      "solution": "Built unified search discovery with dedicated vendor and landlord management portals for property inventory.",
+      "features": [
+        { "title": "Dual Service Ecosystem", "desc": "Seamless switching between education consults and local rental listings." },
+        { "title": "Landlord Self-Service", "desc": "Direct property listing management with image uploads and pricing rules." },
+        { "title": "Date-Based Reservations", "desc": "Real-time calendar availability for short and long-term accommodation." },
+        { "title": "Consultation Scheduler", "desc": "Booking calendar connecting students to certified study advisors." }
+      ]
+    },
+    {
+      "slug": "d247",
+      "name": "D247",
+      "title": "D247 Casino & Betting Platform",
+      "category": "Enterprise Platform",
+      "tagline": "Casino-betting application with high concurrency architecture",
+      "description": "A high-concurrency online platform built with robust real-time state management, secure transaction flows, and modular front-end architecture.",
+      "image": "/assets/images/projects/D247.png",
+      "url": "https://d247.com",
+      "status": "Company",
+      "year": "2025",
+      "color": "#c9bfa8",
+      "ink": "#0a0a0a",
+      "tags": ["Full-Stack", "High Concurrency", "Real-Time", "Web App"],
+      "challenge": "Handling concurrent live updates and complex UI states while maintaining sub-second interaction times and rock-solid reliability under intense traffic peaks.",
+      "solution": "Implemented component caching, dynamic module loading, and lightweight state subscriptions to keep the interface fast, fluid, and predictable.",
+      "features": [
+        { "title": "Real-Time State Engine", "desc": "Live transaction balance and score syncing without full-page re-renders." },
+        { "title": "Modular Architecture", "desc": "Decoupled component tree allowing instant feature rollout and zero-downtime maintenance." },
+        { "title": "Sub-Second Navigation", "desc": "Client-side pre-fetching delivering near-instant transitions between game lobbies." },
+        { "title": "High Security Guardrails", "desc": "Strict input validation, encrypted payloads, and audited session handlers." }
+      ]
+    },
+    {
+      "slug": "skill-scape-ai",
+      "name": "Skill Scape AI",
+      "title": "Skill Scape AI Learning Platform",
+      "category": "AI & EdTech",
+      "tagline": "AI-driven skill assessment and learning roadmap platform",
+      "description": "AI-driven skill assessment and learning roadmap platform providing automated feedback and personalised learning trajectories for developers.",
+      "image": "/assets/images/projects/skill-scape.png",
+      "status": "Personal",
+      "url": "https://github.com/DevAlchamist/skill_scape",
+      "year": "2025",
+      "color": "#bd2519",
+      "ink": "#f5f3ee",
+      "tags": ["Next.js", "AI Integration", "TypeScript", "Tailwind CSS"],
+      "challenge": "Structuring adaptive question workflows and translating AI assessments into visual progress insights without high response latency.",
+      "solution": "Built custom API middleware streaming AI responses and mapped evaluation metrics to intuitive interactive dashboards.",
+      "features": [
+        { "title": "Adaptive Assessment", "desc": "Dynamic difficulty adjustment evaluating real developer code submissions." },
+        { "title": "Live Response Streaming", "desc": "Chunked AI feedback delivered progressively without blocking the browser." },
+        { "title": "Skill Trajectory Maps", "desc": "Visual competency graphs showing strengths, gaps, and milestones." },
+        { "title": "Automated Code Review", "desc": "Granular hints and optimization suggestions generated instantly." }
+      ]
+    },
+    {
+      "slug": "pixie-art-generator",
+      "name": "Pixie Art Generator",
+      "title": "Pixie AI Art Generation Studio",
+      "category": "Creative AI Tool",
+      "tagline": "Transform photos into artistic styles with generative AI",
+      "description": "Transform your photos into stunning artistic styles with our AI-powered generator. From anime to oil paintings, create beautiful memories in seconds.",
+      "status": "Personal",
+      "image": "/assets/images/projects/pixie_art_gen.png",
+      "url": "https://pixie-art-generator.vercel.app/",
+      "year": "2024",
+      "color": "#1e3a8a",
+      "ink": "#f5f3ee",
+      "tags": ["React", "Generative AI", "Image Processing", "Vercel"],
+      "challenge": "Rendering rich visual transformations and managing image generation job queues seamlessly on client browsers without UI freeze.",
+      "solution": "Designed an instant preview flow with optimistic UI updates and real-time generation polling.",
+      "features": [
+        { "title": "Multi-Style Transfer", "desc": "Anime, watercolor, cyberpunk, and oil painting presets available in 1 click." },
+        { "title": "Instant Client Preview", "desc": "Canvas-based image downscaling and pre-upload compression." },
+        { "title": "Gallery Export", "desc": "High-resolution downloading with preservation of metadata and color profiles." },
+        { "title": "Serverless Pipeline", "desc": "Vercel edge functions dispatching inference requests to GPU worker nodes." }
+      ]
+    },
+    {
+      "slug": "task-verse",
+      "name": "Task Verse",
+      "title": "Task Verse Productivity Suite",
+      "category": "Productivity & CMS",
+      "tagline": "Simple task management and skill assessment CMS",
+      "description": "Simple Task Management and Skill Assessment Platform inspired by CMS workflows, offering team task assignment and priority boards.",
+      "status": "Personal",
+      "image": "/assets/images/projects/task-verse.png",
+      "url": "https://github.com/DevAlchamist/skill_scape",
+      "year": "2024",
+      "color": "#2d3748",
+      "ink": "#f5f3ee",
+      "tags": ["Productivity", "CMS", "Full-Stack", "JavaScript"],
+      "challenge": "Creating an uncluttered, distraction-free board interface that feels as fast and responsive as a native desktop utility.",
+      "solution": "Implemented optimistic drag-and-drop state syncing with instant local storage fallbacks.",
+      "features": [
+        { "title": "Fluid Kanban Columns", "desc": "Smooth drag-and-drop task sorting with zero jitter." },
+        { "title": "Subtask Hierarchy", "desc": "Nested checklist items with automated progress percentage indicators." },
+        { "title": "Keyboard Navigation", "desc": "Full shortcut support for creating, tagging, and archiving tasks rapidly." },
+        { "title": "Offline Resilience", "desc": "Cached data state allowing uninterrupted work even when connection drops." }
+      ]
+    },
+    {
+      "slug": "sho-ol",
+      "name": "Sho-ol",
+      "title": "Sho-ol School Management System",
+      "category": "Education & Dashboards",
+      "tagline": "Customizable school dashboards with attendance and inventory tracking",
+      "description": "Customizable school dashboards with attendance tracking, inventory control, fee ledgers, and academic reporting.",
+      "image": "/assets/images/projects/shool.png",
+      "status": "Personal",
+      "url": "https://dns.surf",
+      "year": "2024",
+      "color": "#065f46",
+      "ink": "#f5f3ee",
+      "tags": ["Analytics", "Dashboards", "Role-Based Access"],
+      "challenge": "Unifying disparate administrative tasks into a single clear view that staff can use without extensive training.",
+      "solution": "Designed streamlined role-filtered tables, quick-entry forms, and automated weekly summary generators.",
+      "features": [
+        { "title": "Unified Roster", "desc": "One-click attendance logging with quick filters by grade, section, or status." },
+        { "title": "Inventory Control", "desc": "Tracking physical classroom assets, lab equipment, and library checkouts." },
+        { "title": "Fee Ledger Reports", "desc": "Exportable financial statements and overdue reminder generation." },
+        { "title": "Role Isolation", "desc": "Scoped permissions separating administrators, faculty, and clerical staff." }
+      ]
+    },
+    {
+      "slug": "task-mate",
+      "name": "Task Mate",
+      "title": "Task Mate Minimalist Note & Task App",
+      "category": "Productivity",
+      "tagline": "Scribble your tasks and ideas with zero friction",
+      "description": "Scribble your tasks and ideas with instant categorization, dark mode, and keyboard-first navigation.",
+      "image": "/assets/images/projects/task-mate.png",
+      "status": "Personal",
+      "url": "https://task-mate.vercel.app/",
+      "year": "2024",
+      "color": "#4b5563",
+      "ink": "#f5f3ee",
+      "tags": ["React", "Minimalist", "Vercel"],
+      "challenge": "Maximizing writing and task-capture speed without distracting UI clutter.",
+      "solution": "Built markdown-friendly hotkeys and zero-friction quick note creation with instant autosave.",
+      "features": [
+        { "title": "Rapid Capture", "desc": "Press / to instantly create a new note anywhere on the page." },
+        { "title": "Markdown Highlighting", "desc": "Live preview of headings, code snippets, and bold annotations." },
+        { "title": "Search as You Type", "desc": "Sub-millisecond fuzzy matching across entire note history." },
+        { "title": "Dark & Light Harmony", "desc": "High-contrast colorways calibrated for late-night programming." }
+      ]
+    },
+    {
+      "slug": "cine-verse",
+      "name": "Cine Verse",
+      "title": "Cine Verse Cinema Discovery",
+      "category": "Entertainment & Discovery",
+      "tagline": "Movie exploration and recommendation platform",
+      "description": "Movie exploration and recommendation platform connecting users to curated filmographies, reviews, and streaming availability.",
+      "image": "/assets/images/projects/cineverse.png",
+      "status": "Personal",
+      "url": "https://cine-verse.vercel.app/",
+      "year": "2024",
+      "color": "#7c2d12",
+      "ink": "#f5f3ee",
+      "tags": ["REST API", "React", "Discovery"],
+      "challenge": "Browsing thousands of films with responsive search and dynamic genre filtering without sluggish API responses.",
+      "solution": "Integrated TMDB data sources with debounced search queries and cached poster image pipelines.",
+      "features": [
+        { "title": "Infinite Browse", "desc": "Virtual list rendering thousands of movies smoothly on low-end devices." },
+        { "title": "Filter Matrix", "desc": "Multi-dimensional sorting by release date, rating, genre, and platform." },
+        { "title": "Trailer Overlays", "desc": "Embedded video players with instant modal expansion." },
+        { "title": "Watchlist Persistence", "desc": "Save and categorize films to personal lists with one click." }
+      ]
+    },
+    {
+      "slug": "shop-pulse",
+      "name": "Shop-Pulse",
+      "title": "Shop-Pulse E-Commerce Analytics",
+      "category": "E-Commerce & Data",
+      "tagline": "E-commerce trends and analytics tracking platform",
+      "description": "E-commerce trends and analytics tracking platform helping online storefronts monitor revenue streams and product performance.",
+      "image": "/assets/images/projects/shop-pulse.png",
+      "status": "Personal",
+      "url": "https://sink.cool",
+      "year": "2024",
+      "color": "#047857",
+      "ink": "#f5f3ee",
+      "tags": ["E-Commerce", "Data Visualization", "Analytics"],
+      "challenge": "Presenting multi-metric trends clearly on small screens without overwhelming users with cluttered graphs.",
+      "solution": "Implemented compact visual cards with interactive breakdown drawers and comparative sparklines.",
+      "features": [
+        { "title": "Revenue Velocity", "desc": "Hour-by-hour sales pace comparison against trailing weekly averages." },
+        { "title": "Conversion Funnel", "desc": "Visual drop-off analysis from product view to checkout completion." },
+        { "title": "Inventory Velocity", "desc": "Automated stock run-out estimations based on current purchase velocity." },
+        { "title": "Exportable CSV", "desc": "One-click downloads of reconciliation-ready transaction summaries." }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "dates": "Mar 2025 · Apr 2025",
+      "role": "Full-Stack Developer",
+      "company": "Xploroo",
+      "description": "Responsible for handling the front-end and back-end development of a travel platform and hosting service.",
+      "logo": "/assets/images/experiences/xploroo.ico"
+    },
+    {
+      "dates": "Sep 2024 · Nov 2024",
+      "role": "Sr. Web Developer",
+      "company": "Info Tech Edge",
+      "description": "Responsible for single handedly developing and maintaining web applications, including deployment and server management on CPanel.",
+      "logo": "/assets/images/experiences/infotech_edge.ico"
+    },
+    {
+      "dates": "Jun 2024 · July 2024",
+      "role": "MERN Stack Developer",
+      "company": "Code Sculpt Solutions",
+      "description": "Intern, involved in the development of Skuriya, a platform inspired by Fiverr for artists and creators.",
+      "logo": "/assets/images/experiences/codesculpt.ico"
+    },
+    {
+      "dates": "Apr 2024 · July 2024",
+      "role": "MERN Stack Developer",
+      "company": "Banao Technologies",
+      "description": "Intern, involved in the development of Procurpal, a platform for procurement and supply chain management for small businesses. Handled backend development using Serverless and DynamoDB.",
+      "logo": "/assets/images/experiences/Banao.ico"
+    },
+    {
+      "dates": "Jun 2024 · July 2024",
+      "role": "MERN Stack Developer",
+      "company": "Code Sculpt Solutions",
+      "description": "Intern, involved in various scripts and web applications, including automating event scheduling via Google Calendar API.",
+      "logo": "/assets/images/experiences/freelance.ico"
+    }
+  ],
+  "insights": [
+    {
+      "slug": "planning-a-custom-website",
+      "title": "How to brief a website developer: seven questions to answer.",
+      "category": "Project planning",
+      "artBanner": "A WEBSITE BRIEF.",
+      "artClass": "art-0",
+      "summary": "A clear project brief saves weeks of back-and-forth revisions. Here are the core questions to define before your developer writes a single line of code.",
+      "readTime": "6 min read",
+      "date": "November 2026",
+      "sections": [
+        {
+          "heading": "1. Who will use the website, and what is their primary objective?",
+          "body": "Before discussing visual aesthetics or colors, pinpoint who is landing on the page. Are they corporate procurement managers verifying credentials, direct consumers making an impulse booking, or existing clients looking for portal login? When the primary action is clear, design decisions become obvious."
+        },
+        {
+          "heading": "2. What content already exists, and what needs creation?",
+          "body": "Development velocity stalls most frequently waiting for copy and photography. Establishing realistic content inventories early—who writes headlines, who approves product specs, where high-res photography comes from—keeps the schedule predictable."
+        },
+        {
+          "heading": "3. What third-party systems must the site integrate with?",
+          "body": "Whether it is a CRM like HubSpot, payment processors like Stripe, custom ERPs, or newsletter tools, documenting external connections early prevents major backend rework later."
+        }
+      ]
+    },
+    {
+      "slug": "when-spreadsheets-need-software",
+      "title": "When spreadsheets need software: six signs you've outgrown Excel.",
+      "category": "Architecture & Ops",
+      "artBanner": "BEYOND SPREADSHEETS.",
+      "artClass": "art-1",
+      "summary": "Spreadsheets run companies until multiple team members overwrite data, formula errors propagate silently, and client access becomes impossible.",
+      "readTime": "8 min read",
+      "date": "November 2026",
+      "sections": [
+        {
+          "heading": "1. Concurrent editing collisions",
+          "body": "When team members keep separate versions named 'final_v2_edit.xlsx', coordination collapses. A purpose-built web tool centralizes data with row-level locks and transactional safety."
+        },
+        {
+          "heading": "2. Lack of role-based permissions",
+          "body": "In a spreadsheet, everyone with access can usually see and accidentally delete everything. A dedicated application lets administrators restrict sensitive margins or client billing details to authorized users."
+        },
+        {
+          "heading": "3. Manual copy-paste workflows",
+          "body": "If your team spends Monday mornings copying numbers between three different sheets, an automated pipeline can execute those summaries instantly without error."
+        }
+      ]
+    },
+    {
+      "slug": "planning-product-catalogue-websites",
+      "title": "Planning product catalogue websites: structures that convert.",
+      "category": "E-Commerce & Catalogues",
+      "artBanner": "PRODUCT CATALOGUES.",
+      "artClass": "art-2",
+      "summary": "How to organize thousands of product SKUs with lightning-fast instant search, clean category filtering, and direct inquiry capture.",
+      "readTime": "5 min read",
+      "date": "November 2026",
+      "sections": [
+        {
+          "heading": "1. Hierarchy over deep nesting",
+          "body": "Keep taxonomy intuitive. Users should never be more than three taps away from locating a specification sheet or product variant."
+        },
+        {
+          "heading": "2. Instant client-side filtering",
+          "body": "Pre-indexing product metadata allows faceted filtering—by material, size, wattage, or certification—without page refreshes."
+        },
+        {
+          "heading": "3. Direct RFQ (Request for Quote) flows",
+          "body": "For B2B catalogues, converting visitors means making it effortless to add items to an inquiry basket and request pricing directly."
+        }
+      ]
+    }
+  ]
+}
