@@ -132,6 +132,92 @@
       ]
     },
     {
+      "slug": "ticket-radar",
+      "name": "Ticket Radar",
+      "title": "Ticket Radar – Movie Booking & Availability Tracker",
+      "category": "Web App & Automation",
+      "tagline": "Proactive movie-ticket monitoring, cinema preferences, and instant booking alerts",
+      "description": "A movie-ticket tracking platform designed to eliminate repetitive manual checking by monitoring watchlisted films across selected cinemas and notifying users as soon as advance or regular booking opens.",
+      "image": "/assets/images/projects/ticket-radar.jpg",
+      "url": "",
+      "status": "Personal Project",
+      "year": "2026",
+      "role": "Product Design & Full-Stack Development",
+      "color": "#c8df7e",
+      "ink": "#0a0a0a",
+      "tags": [
+        "Full-Stack Web",
+        "Watchlists",
+        "Scheduled Monitoring",
+        "Notifications",
+        "Seat & Price Visualization",
+        "External APIs"
+      ],
+      "challenge": "Booking availability for upcoming theatre releases is unpredictable—movies are announced before tickets open, forcing moviegoers to repeatedly check booking apps, pick cinemas, and inspect seats manually.",
+      "solution": "Built an interest-based surveillance radar that tracks only watchlisted titles per user, monitors cinema and format availability, visualizes seat maps and pricing preferences (such as center rows or budget tiers), and deep-links straight to checkout when bookings go live.",
+      "features": [
+        {
+          "title": "Interest-Based Watchlist Radar",
+          "desc": "Tracks only user-selected movies across preferred cinemas and formats (IMAX, Dolby Cinema, 4DX) instead of polling every release."
+        },
+        {
+          "title": "Instant Booking Alerts",
+          "desc": "Monitors booking status transitions and notifies users the moment advance or regular ticketing opens."
+        },
+        {
+          "title": "Seat & Pricing Preferences",
+          "desc": "Visualizes seat arrangements and prioritizes middle sightlines, budget-friendly tiers, and best available alternatives where supported."
+        },
+        {
+          "title": "Direct Booking Deep Links",
+          "desc": "Connects alerts directly to the corresponding booking platform so users can complete ticket purchases without extra searching."
+        }
+      ]
+    },
+    {
+      "slug": "k617-movie-mode",
+      "name": "K617 Movie Mode",
+      "title": "K617 Movie Mode – Adaptive RGB Keyboard Lighting",
+      "category": "Windows Desktop & Hardware",
+      "tagline": "Screen-aware Python desktop app driving Redragon K617 Fizz RGB lighting via USB HID",
+      "description": "A lightweight Windows desktop application that extends hardware beyond static presets by capturing live screen visuals, extracting dominant colours and contrast, and streaming adaptive RGB lighting to a Redragon K617 Fizz keyboard over USB HID.",
+      "image": "/assets/images/projects/k617-movie-mode.png",
+      "url": "",
+      "status": "Personal Project",
+      "year": "2026",
+      "role": "Desktop Architecture & HID Integration",
+      "color": "#c7d4e6",
+      "ink": "#0a0a0a",
+      "tags": [
+        "Python",
+        "Windows Desktop",
+        "Screen Capture",
+        "RGB Colour Mapping",
+        "USB HID Control",
+        "System Tray"
+      ],
+      "challenge": "Standard mechanical keyboard RGB presets are static or loop unrelated animations that clash with movies and video content rather than complementing the scene on screen.",
+      "solution": "Engineered a background Python desktop app that samples display frames in real time (10–24 FPS), computes region gradients and brightness smoothing, maps dominant warm or cool scene tones directly to the keyboard's HID interface, handles device reconnects, and restores prior lighting safely on exit.",
+      "features": [
+        {
+          "title": "Real-Time Screen Colour Mapping",
+          "desc": "Samples display regions and translates dominant tones, brightness, and contrast into smooth dynamic RGB transitions."
+        },
+        {
+          "title": "Direct USB HID Hardware Control",
+          "desc": "Communicates directly with the Redragon K617 Fizz firmware over HID with live key-grid preview and reconnect resilience."
+        },
+        {
+          "title": "Global Hotkey & System Tray",
+          "desc": "Runs quietly in the Windows tray with instant Ctrl+Alt+M toggling, configurable FPS, sensitivity, and startup options."
+        },
+        {
+          "title": "Safe Lighting State Restore",
+          "desc": "Automatically saves and restores the keyboard's previous lighting profile whenever Movie Mode is turned off or exited."
+        }
+      ]
+    },
+    {
       "slug": "astrovedaverse",
       "name": "AstroVedaVerse",
       "title": "AstroVedaVerse - AI-Powered Conversational Astrology",
